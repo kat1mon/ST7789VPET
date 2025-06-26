@@ -1,0 +1,6 @@
+/home/kat/Desktop/vpet/build/_deps/picotool/picotool
+/home/kat/Desktop/vpet/build/_deps/picotool/picotoolTargets.cmake
+/home/kat/Desktop/vpet/build/_deps/picotool/picotoolTargets-release.cmake
+/home/kat/Desktop/vpet/build/_deps/picotool/picotoolConfig.cmake
+/home/kat/Desktop/vpet/build/_deps/picotool/picotoolConfigVersion.cmake
+/home/kat/Desktop/vpet/build/_deps/picotool/enc_bootloader.elf

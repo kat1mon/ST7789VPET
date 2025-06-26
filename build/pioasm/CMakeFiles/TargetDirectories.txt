@@ -1,0 +1,7 @@
+/home/kat/Desktop/vpet/build/pioasm/CMakeFiles/pioasm.dir
+/home/kat/Desktop/vpet/build/pioasm/CMakeFiles/edit_cache.dir
+/home/kat/Desktop/vpet/build/pioasm/CMakeFiles/rebuild_cache.dir
+/home/kat/Desktop/vpet/build/pioasm/CMakeFiles/list_install_components.dir
+/home/kat/Desktop/vpet/build/pioasm/CMakeFiles/install.dir
+/home/kat/Desktop/vpet/build/pioasm/CMakeFiles/install/local.dir
+/home/kat/Desktop/vpet/build/pioasm/CMakeFiles/install/strip.dir

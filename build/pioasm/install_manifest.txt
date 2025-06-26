@@ -1,0 +1,5 @@
+/home/kat/Desktop/vpet/build/pioasm-install/pioasm/pioasm
+/home/kat/Desktop/vpet/build/pioasm-install/pioasm/pioasmTargets.cmake
+/home/kat/Desktop/vpet/build/pioasm-install/pioasm/pioasmTargets-release.cmake
+/home/kat/Desktop/vpet/build/pioasm-install/pioasm/pioasmConfig.cmake
+/home/kat/Desktop/vpet/build/pioasm-install/pioasm/pioasmConfigVersion.cmake
