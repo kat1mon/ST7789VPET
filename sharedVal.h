@@ -6,6 +6,7 @@
 
 extern int64_t seconds;
 extern Digimon digi;
+extern int poopCounter;
 
 #endif
 extern spin_lock_t *digimonLock;
