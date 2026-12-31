@@ -1,22 +1,27 @@
 # Distributed under the OSI-approved BSD 3-Clause License.  See accompanying
 # file Copyright.txt or https://cmake.org/licensing for details.
 
-cmake_minimum_required(VERSION 3.5)
+cmake_minimum_required(VERSION ${CMAKE_VERSION}) # this file comes with cmake
 
+# If CMAKE_DISABLE_SOURCE_CHANGES is set to true and the source directory is an
+# existing directory in our source tree, calling file(MAKE_DIRECTORY) on it
+# would cause a fatal error, even though it would be a no-op.
+if(NOT EXISTS "/home/picodev/dev/ST7789VPET/build/_deps/picotool-src")
+  file(MAKE_DIRECTORY "/home/picodev/dev/ST7789VPET/build/_deps/picotool-src")
+endif()
 file(MAKE_DIRECTORY
-  "/home/kat/Desktop/vpet/build/_deps/picotool-src"
-  "/home/kat/Desktop/vpet/build/_deps/picotool-build"
-  "/home/kat/Desktop/vpet/build/_deps/picotool-subbuild/picotool-populate-prefix"
-  "/home/kat/Desktop/vpet/build/_deps/picotool-subbuild/picotool-populate-prefix/tmp"
-  "/home/kat/Desktop/vpet/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp"
-  "/home/kat/Desktop/vpet/build/_deps/picotool-subbuild/picotool-populate-prefix/src"
-  "/home/kat/Desktop/vpet/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp"
+  "/home/picodev/dev/ST7789VPET/build/_deps/picotool-build"
+  "/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix"
+  "/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/tmp"
+  "/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp"
+  "/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src"
+  "/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp"
 )
 
 set(configSubDirs )
 foreach(subDir IN LISTS configSubDirs)
-    file(MAKE_DIRECTORY "/home/kat/Desktop/vpet/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/${subDir}")
+    file(MAKE_DIRECTORY "/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/${subDir}")
 endforeach()
 if(cfgdir)
-  file(MAKE_DIRECTORY "/home/kat/Desktop/vpet/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp${cfgdir}") # cfgdir has leading slash
+  file(MAKE_DIRECTORY "/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp${cfgdir}") # cfgdir has leading slash
 endif()

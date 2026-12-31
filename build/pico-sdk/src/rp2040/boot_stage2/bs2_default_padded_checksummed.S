@@ -1,4 +1,4 @@
-// Padded and checksummed version of: /home/kat/Desktop/vpet/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.bin
+// Padded and checksummed version of: /home/picodev/dev/ST7789VPET/build/pico-sdk/src/rp2040/boot_stage2/bs2_default.bin
 
 .cpu cortex-m0plus
 .thumb

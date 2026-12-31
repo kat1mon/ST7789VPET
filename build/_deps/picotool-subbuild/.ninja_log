@@ -1,0 +1,21 @@
+# ninja log v6
+1	20	1798696249557556676	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-mkdir	187bb432594467ec
+1	20	1798696249557556676	/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-mkdir	187bb432594467ec
+20	11709	1798696261245662265	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-download	e4c6efd6d8c261f4
+20	11709	1798696261245662265	/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-download	e4c6efd6d8c261f4
+11709	11728	1798696261245662265	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-update	53015708c03369a1
+11709	11728	1798696261245662265	/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-update	53015708c03369a1
+11728	11746	1798696261281662590	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-patch	d38be836ba62b752
+11728	11746	1798696261281662590	/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-patch	d38be836ba62b752
+11746	11764	1798696261301662771	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-configure	ad2ea946a8bd5f0c
+11746	11764	1798696261301662771	/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-configure	ad2ea946a8bd5f0c
+11764	11784	1798696261321662951	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-build	766fe04fe91ca4c5
+11764	11784	1798696261321662951	/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-build	766fe04fe91ca4c5
+11784	11804	1798696261341663132	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-install	d3fe46c61fa37e8
+11784	11804	1798696261341663132	/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-install	d3fe46c61fa37e8
+11804	11822	1798696261357663277	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-test	f37e9091d10b6656
+11804	11822	1798696261357663277	/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-test	f37e9091d10b6656
+11822	11851	1798696261389663565	CMakeFiles/picotool-populate-complete	b186386e4b29c51a
+11822	11851	1798696261389663565	picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-done	b186386e4b29c51a
+11822	11851	1798696261389663565	/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/CMakeFiles/picotool-populate-complete	b186386e4b29c51a
+11822	11851	1798696261389663565	/home/picodev/dev/ST7789VPET/build/_deps/picotool-subbuild/picotool-populate-prefix/src/picotool-populate-stamp/picotool-populate-done	b186386e4b29c51a

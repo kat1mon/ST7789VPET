@@ -4,6 +4,6 @@
 
 method=source_dir
 command=
-source_dir=/home/kat/Desktop/vpet/build/_deps/picotool-src/enc_bootloader
+source_dir=/home/picodev/dev/ST7789VPET/build/_deps/picotool-src/enc_bootloader
 work_dir=
 

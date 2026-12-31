@@ -1,14 +1,14 @@
 # Target labels
  picotoolBuild
 # Source files and their labels
-/home/kat/Desktop/vpet/build/CMakeFiles/picotoolBuild
-/home/kat/Desktop/vpet/build/CMakeFiles/picotoolBuild.rule
-/home/kat/Desktop/vpet/build/CMakeFiles/picotoolBuild-complete.rule
-/home/kat/Desktop/vpet/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
-/home/kat/Desktop/vpet/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
-/home/kat/Desktop/vpet/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
-/home/kat/Desktop/vpet/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
-/home/kat/Desktop/vpet/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
-/home/kat/Desktop/vpet/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
-/home/kat/Desktop/vpet/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
-/home/kat/Desktop/vpet/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule
+/home/picodev/dev/ST7789VPET/build/CMakeFiles/picotoolBuild
+/home/picodev/dev/ST7789VPET/build/CMakeFiles/picotoolBuild.rule
+/home/picodev/dev/ST7789VPET/build/CMakeFiles/picotoolBuild-complete.rule
+/home/picodev/dev/ST7789VPET/build/picotool/src/picotoolBuild-stamp/picotoolBuild-build.rule
+/home/picodev/dev/ST7789VPET/build/picotool/src/picotoolBuild-stamp/picotoolBuild-configure.rule
+/home/picodev/dev/ST7789VPET/build/picotool/src/picotoolBuild-stamp/picotoolBuild-download.rule
+/home/picodev/dev/ST7789VPET/build/picotool/src/picotoolBuild-stamp/picotoolBuild-install.rule
+/home/picodev/dev/ST7789VPET/build/picotool/src/picotoolBuild-stamp/picotoolBuild-mkdir.rule
+/home/picodev/dev/ST7789VPET/build/picotool/src/picotoolBuild-stamp/picotoolBuild-patch.rule
+/home/picodev/dev/ST7789VPET/build/picotool/src/picotoolBuild-stamp/picotoolBuild-test.rule
+/home/picodev/dev/ST7789VPET/build/picotool/src/picotoolBuild-stamp/picotoolBuild-update.rule
